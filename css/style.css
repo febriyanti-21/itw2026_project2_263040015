@@ -8,12 +8,12 @@
 
 /* ROOT */
 :root {
-    --dark: #20252b;
-    --cream: #f6f0e7;
-    --paper: #fffdf8;
-    --coral: #ef795f;
-    --coral-dark: #d85f4b;
-    --muted: #777b78;
+    --dark: #173B67;
+    --cream: #EAF5FD;
+    --paper: #F8FCFF;
+    --coral: #A9D6F5;
+    --coral-dark: #4A8FC5;
+    --muted: #71869A;
 }
 
 /* GENERAL */
@@ -22,7 +22,7 @@ html {
 }
 
 body {
-    background: #e7e4dc;
+    background: #DCECF8;
     color: var(--dark);
     font-family: "DM Sans", Arial, sans-serif;
     line-height: 1.6;
@@ -77,7 +77,7 @@ main {
     position: sticky;
     top: 12px;
     z-index: 20;
-    box-shadow: 0 10px 35px rgba(32,37,43,.08);
+    box-shadow: 0 10px 35px rgba(23,59,103,.08);
 }
 
 .logo {
@@ -95,7 +95,7 @@ main {
     display: flex;
     align-items: center;
     gap: 28px;
-    color: #555d5e;
+    color: #555D6B;
     font-size: .84rem;
 }
 
@@ -142,7 +142,7 @@ main {
 }
 
 .button-coral:hover {
-    background: #ff9278;
+    background: #C5E5FA;
 }
 
 .text-link {
@@ -178,7 +178,7 @@ main {
 
 .hero-text {
     max-width: 450px;
-    color: #c7ccca;
+    color: #D0E0EE;
     font-size: .94rem;
     margin: 24px 0 30px;
 }
@@ -192,12 +192,12 @@ main {
 
 .play-link {
     font-size: .8rem;
-    color: #e5e6e1;
+    color: #E5F1FA;
 }
 
 .hero-foot {
     margin-top: 65px;
-    color: #8d9895;
+    color: #A5BED3;
     font-size: .58rem;
     letter-spacing: .16em;
 }
@@ -281,7 +281,7 @@ main {
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-    color: #666e6a;
+    color: #536B82;
     font-size: .78rem;
 }
 
